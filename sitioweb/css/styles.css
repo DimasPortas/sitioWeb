@@ -1,0 +1,562 @@
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 16px;
+    font-family: 'krub', sans-serif;
+    margin: 0;
+    padding: 0;
+    /* PUNTO 1: DEGRADADOS CON CSS - Parte 2/2 */
+    background-image: linear-gradient(to top, var(--grisclaro) 0%, var(--blanco) 100%);
+}
+
+:root {
+    --blanco: #ffffff;
+    --oscuro: #ffd900;
+    --primario: #86918b;
+    --secundario: #a8b007e4;
+    --gris: #31e9cae4;
+    /* PUNTO 1: DEGRADADOS CON CSS - Parte 1/2 */
+    --grisclaro:#DFE9F3;
+}
+
+.ibm-plex-mono-regular {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.ibm-plex-mono-bold {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 3.8rem;
+    margin: 1rem 0;
+    padding: 0 2rem;
+}
+
+.titulo span {
+    font-size: 3rem;
+}
+
+/* PUNTO 2: CENTRAR CONTENIDO PRINCIPAL */
+.contenedor {
+    max-width: 120rem;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* PUNTO 3: SOMBRAS CON CSS - Clase sombra */
+.sombra {
+    box-shadow: 0px 5px 15px 0px rgba(112,112,112,0.48);
+    background-color: var(--blanco);
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+/* PUNTO 4: CSS GRID EN SERVICIOS */
+@media (min-width: 768px) {
+    .servicios {
+        display: grid;
+        grid-template-columns: 33.33% 33.33% 33.33%;
+        column-gap: 1rem;
+    }
+}
+
+/* PUNTO 5: FINALIZAR SECCIÓN DE SERVICIOS */
+.servicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.servicio h3 {
+    color: var(--secundario);
+    font-weight: normal;
+}
+
+.servicio p {
+    line-height: 2;
+    text-align: center;
+}
+
+.servicio .iconos {
+    height: 15rem;
+    width: 15rem;
+    background-color: var(--primario);
+    border-radius: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/* PUNTO 6: FORMULARIO DE CONTACTO - */
+.formulario {
+    background-color: var(--gris);
+    width: min(60rem, 100%);
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0px 5px 15px 0px rgba(112,112,112,0.48);
+}
+
+.formulario fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.formulario legend {
+    text-align: center;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: var(--primario);
+    padding: 0 1rem;
+}
+
+/* PUNTO 7: INPUTS Y CAMPOS - */
+.campo {
+    margin-bottom: 1rem;
+}
+
+.campo label {
+    color: var(--blanco);
+    font-weight: bold;
+    margin-bottom: .5rem;
+    display: block;
+    font-size: 1.6rem;
+}
+
+.campo textarea {
+    height: 20rem;
+}
+
+/* PUNTO 7: INPUTS VISIBLES -  */
+.input-text {
+    width: 100%;
+    border: none;
+    padding: 1.5rem;
+    border-radius: .5rem;
+    font-size: 1.6rem;
+    font-family: 'krub', sans-serif;
+    box-sizing: border-box;
+    background-color: var(--blanco);
+    color: #333;
+}
+
+.input-text:focus {
+    outline: 2px solid var(--secundario);
+}
+
+/* PUNTO 8: BOTÓN ENVIAR -  */
+.boton {
+    background-color: var(--secundario);
+    color: var(--blanco);
+    padding: 1.5rem 3rem;
+    margin-top: 2rem;
+    font-size: 2rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: .5rem;
+    width: 100%;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    font-family: 'krub', sans-serif;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.boton:hover {
+    background-color: var(--oscuro);
+    cursor: pointer;
+    transform: scale(1.02);
+}
+
+/* PUNTO 8: UTILIDADES */
+.w-sm-100 {
+    width: 100%;
+}
+
+.flex {
+    display: flex;
+}
+
+.alinear-derecha {
+    justify-content: flex-end;
+}
+
+@media (min-width: 768px) {
+    .w-sm-100 {
+        width: auto;
+    }
+}
+
+/* PUNTO 9: POSICIONAMIENTO DE INPUTS CON GRID -  */
+@media (min-width: 768px) {
+    .contenedor-campos {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .campo:nth-child(3),
+    .campo:nth-child(4) {
+        grid-column: 1 / 3;
+    }
+}
+
+/* PUNTO 10: FOOTER */
+.footer {
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    color: var(--primario);
+}
+
+/* ESTILOS EXISTENTES QUE SE MANTIENEN */
+
+.nav-bg {
+    background-color: var(--primario);
+    width: 100%;
+}
+
+.navegacion-principal {
+    background-color: var(--primario);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.navegacion-principal a {
+    color: var(--secundario);
+    text-decoration: none;
+    font-size: 2.2rem;
+    font-weight: 700;
+    padding: 1.2rem 1rem;
+    display: block;
+    text-align: center;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.navegacion-principal a:last-child {
+    border-bottom: none;
+}
+
+.navegacion-principal a:hover {
+    background-color: var(--oscuro);
+    color: var(--blanco);
+    border-radius: 0;
+}
+
+@media (min-width: 768px) {
+    .navegacion-principal {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 0;
+        padding: 0;
+    }
+    
+    .navegacion-principal a {
+        font-size: 2rem;
+        padding: 1.5rem 1rem;
+        border-bottom: none;
+        border-right: 1px solid rgba(255, 255, 255, 0.3);
+        flex: 1;
+    }
+    
+    .navegacion-principal a:last-child {
+        border-right: none;
+    }
+    
+    .titulo {
+        font-size: 3.5rem;
+    }
+    
+    .titulo span {
+        font-size: 2.8rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .navegacion-principal a {
+        font-size: 2.2rem;
+        padding: 1.5rem 2rem;
+    }
+}
+
+@media (max-width: 390px) {
+    .navegacion-principal a {
+        font-size: 1.8rem;
+        padding: 1rem 0.8rem;
+    }
+    
+    .titulo {
+        font-size: 2.8rem;
+        padding: 0 1rem;
+    }
+    
+    .titulo span {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 320px) {
+    .navegacion-principal a {
+        font-size: 1.6rem;
+        padding: 0.8rem 0.5rem;
+    }
+    
+    .titulo {
+        font-size: 2.4rem;
+    }
+    
+    .titulo span {
+        font-size: 1.8rem;
+    }
+}
+
+.hero {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), url('../UX.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--blanco);
+    position: relative;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    /* PUNTO 3: SOMBRAS CON CSS - Separación con contenido */
+    margin-bottom: 2rem;
+}
+
+.contenido-hero {
+    z-index: 1;
+    max-width: 800px;
+    padding: 0 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.contenido-hero h2 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    color: var(--blanco);
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.contenido-hero p {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--blanco);
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+    margin-bottom: 3rem;
+    opacity: 0.9;
+}
+
+.contenido-hero a {
+    display: inline-block;
+    background-color: var(--secundario);
+    color: var(--blanco);
+    padding: 1.2rem 3rem;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-size: 1.6rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.contenido-hero a:hover {
+    background-color: var(--oscuro);
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+h2 {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    font-size: 3rem;
+    color: var(--secundario);
+    text-align: center;
+    margin: 3rem 0 2rem 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-size: 2.2rem;
+    color: var(--primario);
+    margin: 2rem 0 1rem 0;
+    text-align: center;
+}
+
+.ubicacion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem 0 3rem 0;
+    gap: 1rem;
+}
+
+.ubicacion svg {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 0.5rem;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.ubicacion p {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--blanco);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: 350px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+    
+    .contenido-hero h2 {
+        font-size: 2.8rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .contenido-hero p {
+        font-size: 1.6rem;
+        margin-bottom: 2.5rem;
+    }
+    
+    .contenido-hero a {
+        padding: 1rem 2.5rem;
+        font-size: 1.4rem;
+    }
+    
+    h2 {
+        font-size: 2.5rem;
+    }
+    
+    h3 {
+        font-size: 2rem;
+    }
+    
+    .ubicacion {
+        margin: 1.5rem 0 2.5rem 0;
+        gap: 0.8rem;
+    }
+    
+    .ubicacion svg {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .ubicacion p {
+        font-size: 1.6rem;
+    }
+    
+    /* FORMULARIO RESPONSIVE */
+    .contenedor-campos {
+        display: block !important;
+    }
+    
+    .campo:nth-child(3),
+    .campo:nth-child(4) {
+        grid-column: unset !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        height: 300px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+    }
+    
+    .contenido-hero h2 {
+        font-size: 2.2rem;
+        margin-bottom: 1rem;
+    }
+    
+    .contenido-hero p {
+        font-size: 1.4rem;
+        margin-bottom: 2rem;
+    }
+    
+    .contenido-hero a {
+        padding: 0.8rem 2rem;
+        font-size: 1.2rem;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+    
+    h3 {
+        font-size: 1.8rem;
+    }
+    
+    .ubicacion {
+        margin: 1rem 0 2rem 0;
+        gap: 0.6rem;
+    }
+    
+    .ubicacion svg {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .ubicacion p {
+        font-size: 1.4rem;
+    }
+    
+    .formulario {
+        padding: 1.5rem;
+    }
+    
+    .input-text {
+        padding: 1.2rem;
+    }
+    
+    .boton {
+        padding: 1.2rem 2rem;
+        font-size: 1.8rem;
+    }
+}
